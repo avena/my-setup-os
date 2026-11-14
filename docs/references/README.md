@@ -4,6 +4,8 @@ This directory contains curated references and inspiration for managing your dot
 
 ## Table of Contents
 
+- [Projetos & Ferramentas Avaliadas (AI & Dev)](./projetos-e-ferramentas.md)
+- [Flashcards: Templates & Arquitetura](./flashcards/README.md)
 - [Famous Dotfiles Repositories](#famous-dotfiles-repositories)
 - [Dotfiles Management Tools](#dotfiles-management-tools)
 - [Terminal & Shell Configuration](#terminal--shell-configuration)
