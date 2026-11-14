@@ -60,6 +60,10 @@ This directory contains curated references and inspiration for managing your dot
 
 ## Additional Resources
 
+### Flashcards Architecture & Templates
+- **Path**: [flashcards/README.md](./flashcards/README.md)
+- **Description**: Reusable 3D-flip flashcard template, L1/L2/L3 pedagogy, and reference catalog for study modules across projects.
+
 ### Dotfiles Topic on GitHub
 - **URL**: https://github.com/topics/dotfiles
 - **Description**: Explore thousands of dotfiles repositories on GitHub
