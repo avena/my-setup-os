@@ -27,17 +27,18 @@ else
 fi
 echo "Engine detectada: ${CONTAINER_CLI}"
 
-# 2. Parametros interativos com defaults
-DEFAULT_DEST="${HOME}/projetos/mission-control"
+# 2. Parametros interativos usando $HOME como referencia padrao
+PROJETOS_DIR="${HOME}/projetos"
+DEFAULT_DEST="${PROJETOS_DIR}/mission-control"
 DEFAULT_PORT="3001"
 
 read -r -p "Diretorio no WSL [default: ${DEFAULT_DEST}]: " DEST_DIR
 DEST_DIR="${DEST_DIR:-$DEFAULT_DEST}"
 
-# Bloqueia caminhos dentro de /mnt/c/ para evitar corrupcao de SQLite WAL
+# Bloqueia caminhos dentro de /mnt/ para evitar corrupcao de SQLite WAL
 if [[ "${DEST_DIR}" == /mnt/* ]]; then
     echo "AVISO CRITICO: ${DEST_DIR} esta sob /mnt/. O SQLite WAL nao suporta file-locking de 9P."
-    read -r -p "Deseja forcar para ${DEFAULT_DEST}? [S/n]: " FORCE_NATIVE
+    read -r -p "Deseja forcar para o filesystem nativo ${DEFAULT_DEST}? [S/n]: " FORCE_NATIVE
     if [[ "${FORCE_NATIVE}" != "n" && "${FORCE_NATIVE}" != "N" ]]; then
         DEST_DIR="${DEFAULT_DEST}"
     fi

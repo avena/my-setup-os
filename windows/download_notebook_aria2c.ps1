@@ -96,7 +96,7 @@ if (-not $PSBoundParameters.ContainsKey('Resolucao') -and -not $AudioOnly -and -
     }
 }
 
-# 2. Validacao do arquivo de URLs ou entrada manual
+# 2. Validacao do arquivo de URLs ou entrada manual (usa caminhos relativos ao local de execucao)
 if (-not (Test-Path $ArquivoUrl)) {
     Write-Host "Arquivo '$ArquivoUrl' nao encontrado." -ForegroundColor Yellow
     $urlDigitada = Read-Host "Cole a URL do video/playlist (ou Enter para sair)"
@@ -109,14 +109,18 @@ if (-not (Test-Path $ArquivoUrl)) {
     $targetArgs = @("-a", $ArquivoUrl)
 }
 
-# 3. Diretorio e template de saida
+# 3. Diretorio e template de saida padronizado
+# Formato: YYYY-MM-DD_TITULO_SANITIZADO_[ID].ext
+$dataHoje = Get-Date -Format "yyyy-MM-dd"
+$filePattern = "%(upload_date>%Y-%m-%d,$dataHoje)s_%(title)s_[%(id)s].%(ext)s"
+
 if ($OutputDir -and $OutputDir -ne ".") {
     if (-not (Test-Path $OutputDir)) {
         New-Item -ItemType Directory -Path $OutputDir -Force | Out-Null
     }
-    $outputTemplate = Join-Path $OutputDir "%(upload_date>%Y-%m-%d)s %(title)s [%(id)s].%(ext)s"
+    $outputTemplate = Join-Path $OutputDir $filePattern
 } else {
-    $outputTemplate = "%(upload_date>%Y-%m-%d)s %(title)s [%(id)s].%(ext)s"
+    $outputTemplate = $filePattern
 }
 
 # 4. Monta argumentos do yt-dlp
@@ -124,11 +128,31 @@ $ytdlpArgs = @()
 $ytdlpArgs += $targetArgs
 $ytdlpArgs += @("-o", $outputTemplate)
 
-# Cookies automaticos se existirem na pasta local
-$cookiesPath = Join-Path (Get-Location) "cookies.txt"
-if (Test-Path $cookiesPath) {
-    Write-Host "Usando cookies de: $cookiesPath" -ForegroundColor Yellow
-    $ytdlpArgs += @("--cookies", $cookiesPath)
+# Sanitizacao avancada de caracteres e espacos por '_' mantendo [id] intacto
+$ytdlpArgs += @(
+    "--windows-filenames",
+    "--replace-in-metadata", "title", "[^\w\s-]", "",
+    "--replace-in-metadata", "title", "[\s_]+", "_",
+    "--replace-in-metadata", "title", "^_|_$", ""
+)
+
+# Cookies automaticos se existirem na pasta local ou no $HOME e forem Netscape valido
+$cookiesPath = if (Test-Path (Join-Path (Get-Location) "cookies.txt")) {
+    Join-Path (Get-Location) "cookies.txt"
+} elseif (Test-Path (Join-Path $HOME "cookies.txt")) {
+    Join-Path $HOME "cookies.txt"
+} else {
+    $null
+}
+
+if ($cookiesPath -and (Get-Item $cookiesPath).Length -gt 0) {
+    $firstLine = (Get-Content $cookiesPath -TotalCount 1 2>$null)
+    if ($firstLine -match '^#\s*(Netscape|HTTP Cookie)') {
+        Write-Host "Usando cookies de: $cookiesPath" -ForegroundColor Yellow
+        $ytdlpArgs += @("--cookies", $cookiesPath)
+    } else {
+        Write-Host "Aviso: '$cookiesPath' nao esta no formato Netscape valido. Ignorando cookies." -ForegroundColor Yellow
+    }
 }
 
 # Mapeamento por modo

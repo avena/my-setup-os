@@ -1,7 +1,8 @@
 #Requires -Version 7.0
 [CmdletBinding()]
 param(
-    [string]$Distro = ""
+    [string]$Distro = "",
+    [string]$WslCommand = ""
 )
 
 $ErrorActionPreference = "Stop"
@@ -19,28 +20,42 @@ Start-Transcript -Path $logFile -Append | Out-Null
 Write-Host "=== [CrawlSEO Windows -> WSL Container Bridge] ===" -ForegroundColor Cyan
 Write-Host "Log gravado em: $logFile"
 
-# 1. Verifica disponibilidade do WSL
-if (-not (Get-Command "wsl" -ErrorAction SilentlyContinue)) {
-    Write-Error "WSL nao encontrado no Windows. Instale com 'wsl --install'."
+# 1. Detecta engine de container do WSL (wslc prioritario, fallback para wsl)
+$wslBin = if ($WslCommand) {
+    $WslCommand
+} elseif (Get-Command "wslc" -ErrorAction SilentlyContinue) {
+    "wslc"
+} elseif (Get-Command "wsl" -ErrorAction SilentlyContinue) {
+    "wsl"
+} else {
+    Write-Error "Nem 'wslc' nem 'wsl' foram encontrados no Windows."
     Stop-Transcript | Out-Null
     exit 1
 }
 
-# 2. Converte caminho do script bash para formato Linux dentro do WSL
-# ponytail: mapeia caminho Windows para /mnt/c/... apenas para localizar o script orquestrador
+Write-Host "Ferramenta WSL selecionada: $wslBin" -ForegroundColor Yellow
+
+# 2. Converte caminho do script bash para formato Linux dentro do WSL usando wslpath dinâmico
 $bashScriptWin = Join-Path $scriptDir "setup-crawlseo.sh"
-$bashScriptWsl = ($bashScriptWin -replace "\\", "/").Replace("C:", "/mnt/c").Replace("c:", "/mnt/c")
+$distroParams = if ($Distro) { @("-d", $Distro) } else { @() }
 
-# 3. Monta comando wsl
-$distroArg = if ($Distro) { "-d $Distro" } else { "" }
+$bashScriptWsl = (& $wslBin @distroParams wslpath -u "$bashScriptWin" 2>$null)
+if (-not $bashScriptWsl) {
+    $drive = $bashScriptWin.Substring(0, 1).ToLower()
+    $rest = ($bashScriptWin.Substring(2) -replace "\\", "/")
+    $bashScriptWsl = "/mnt/$drive$rest"
+} else {
+    $bashScriptWsl = $bashScriptWsl.Trim()
+}
 
+# 3. Monta comando e dispara no WSL nativo
 Write-Host "Invocando setup no filesystem nativo do WSL (ext4)..." -ForegroundColor Yellow
 $wslCmd = "chmod +x '$bashScriptWsl' && bash '$bashScriptWsl'"
 
 if ($Distro) {
-    wsl -d $Distro -e bash -lic "$wslCmd"
+    & $wslBin -d $Distro -e bash -lic "$wslCmd"
 } else {
-    wsl -e bash -lic "$wslCmd"
+    & $wslBin -e bash -lic "$wslCmd"
 }
 
 Write-Host "`nProcesso concluido. Acesso local: http://localhost:3000" -ForegroundColor Green
