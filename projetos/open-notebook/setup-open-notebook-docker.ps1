@@ -20,26 +20,38 @@ Start-Transcript -Path $logFile -Append | Out-Null
 Write-Host "=== [Open Notebook Windows -> WSL Container Bridge] ===" -ForegroundColor Cyan
 Write-Host "Log gravado em: $logFile"
 
-# 1. Detecta engine de container do WSL (wslc prioritario, fallback para wsl)
+# 1. Detecta engine de container do WSL (wsl.exe prioritario, wslc como fallback)
+# wslc nao suporta os flags '-e' / '-d' nem o subcomando 'wslpath' do wsl.exe,
+# entao wsl.exe e sempre preferido quando disponivel.
+$wslExe = Get-Command "wsl" -ErrorAction SilentlyContinue
+$wslcBin = Get-Command "wslc" -ErrorAction SilentlyContinue
+
 $wslBin = if ($WslCommand) {
     $WslCommand
-} elseif (Get-Command "wslc" -ErrorAction SilentlyContinue) {
-    "wslc"
-} elseif (Get-Command "wsl" -ErrorAction SilentlyContinue) {
+} elseif ($wslExe) {
     "wsl"
+} elseif ($wslcBin) {
+    "wslc"
 } else {
-    Write-Error "Nem 'wslc' nem 'wsl' foram encontrados no Windows."
+    Write-Error "Nem 'wsl' nem 'wslc' foram encontrados no Windows."
     Stop-Transcript | Out-Null
     exit 1
 }
 
+$IsWslExe = if ($WslCommand) { ($WslCommand -eq "wsl") } else { ($wslBin -eq "wsl") }
+
 Write-Host "Ferramenta WSL selecionada: $wslBin" -ForegroundColor Yellow
 
-# 2. Converte caminho do script bash para formato Linux dentro do WSL usando wslpath dinamico
+# 2. Converte caminho do script bash para formato Linux dentro do WSL
 $bashScriptWin = Join-Path $scriptDir "setup-open-notebook.sh"
-$distroParams = if ($Distro) { @("-d", $Distro) } else { @() }
 
-$bashScriptWsl = (& $wslBin @distroParams wslpath -u "$bashScriptWin" 2>$null)
+if ($IsWslExe) {
+    $distroParams = if ($Distro) { @("-d", $Distro) } else { @() }
+    $bashScriptWsl = (& $wslBin @distroParams wslpath -u "$bashScriptWin" 2>$null)
+} else {
+    $bashScriptWsl = $null  # wslc nao tem wslpath; usa conversao manual abaixo
+}
+
 if (-not $bashScriptWsl) {
     $drive = $bashScriptWin.Substring(0, 1).ToLower()
     $rest = ($bashScriptWin.Substring(2) -replace "\\", "/")
@@ -52,10 +64,16 @@ if (-not $bashScriptWsl) {
 Write-Host "Invocando setup no filesystem nativo do WSL (ext4)..." -ForegroundColor Yellow
 $wslCmd = "chmod +x '$bashScriptWsl' && bash '$bashScriptWsl'"
 
-if ($Distro) {
-    & $wslBin -d $Distro -e bash -lic "$wslCmd"
+if ($IsWslExe) {
+    $bashArgs = @("-e", "bash", "-lic", "$wslCmd")
+    if ($Distro) {
+        & $wslBin -d $Distro @bashArgs
+    } else {
+        & $wslBin @bashArgs
+    }
 } else {
-    & $wslBin -e bash -lic "$wslCmd"
+    # wslc nao reconhece '-e' nem '-d'; executa o comando direto
+    & $wslBin "bash" "-lic" "$wslCmd"
 }
 
 Write-Host "`nProcesso concluido. Acesso local: http://localhost:8502" -ForegroundColor Green
