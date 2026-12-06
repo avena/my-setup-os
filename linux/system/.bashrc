@@ -167,3 +167,5 @@ export ENTIRE_TOKEN_STORE=file
 
 # Entire CLI shell completion
 source <(entire completion bash)
+export GEMINI_API_KEY="AIzaSyALLZvDUI0Eujo8kXcAAYVK3iszgBX1zao"
+export NVIDIANIM_API_KEY="nvapi-SUA_CHAVE_AQUI"
