@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "description": "Catálogo declarativo de skills do my-setup-os. 'local' = versionadas no repo (copiadas para ~/.agents/skills); 'upstream' = instaladas de repos GitHub via npx skills.",
+  "skills_root": "~/.agents/skills",
+  "local": [
+    {
+      "id": "progressive-web-app",
+      "path": ".agents/skills/progressive-web-app",
+      "category": "Mobile / Web Development / Frontend / Offline-First",
+      "triggers": ["PWA", "service worker", "manifest", "Workbox", "offline", "instalar app", "push notifications (VAPID)"],
+      "sources": ["artubss/SKILLS-CLAUDE-CODE (PT-BR, Security A)", "secondsky/claude-skills (MCP Market)"]
+    }
+  ],
+  "upstream": [
+    {
+      "id": "deep-research",
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "license": "Apache-2.0",
+      "install_cmd": "npx -y skills@latest add google-gemini/demolab -g -y --skill deep-research",
+      "category": "Research / Multi-agent",
+      "triggers": ["deep research", "pesquisa profunda", "multi-agent research", "comparativo amplo"],
+      "optional_deps": ["subagentes do agente hospedeiro"]
+    },
+    {
+      "id": "gemini-frontend-design",
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "license": "Apache-2.0",
+      "install_cmd": "npx -y skills@latest add google-gemini/demolab -g -y --skill gemini-frontend-design",
+      "category": "Web Development / Frontend / Design",
+      "triggers": ["frontend design", "landing page", "redesign de interface", "UI polida"],
+      "optional_deps": []
+    },
+    {
+      "id": "nano-banana-parallax",
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "license": "Apache-2.0",
+      "install_cmd": "npx -y skills@latest add google-gemini/demolab -g -y --skill nano-banana-parallax",
+      "category": "Web Development / Frontend / Motion & 3D",
+      "triggers": ["parallax", "scroll storytelling", "2.5D microsite", "nano banana"],
+      "optional_deps": [
+        "node >= 22",
+        "npm install em <skill>/scripts (@google/genai, playwright, sharp)",
+        "npx playwright install chromium",
+        "GEMINI_API_KEY (ou GOOGLE_API_KEY)"
+      ]
+    },
+    {
+      "id": "modern-web-guidance",
+      "repo": "GoogleChrome/modern-web-guidance",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance",
+      "license": "Apache-2.0",
+      "install_cmd": "npx -y skills@latest add GoogleChrome/modern-web-guidance -g -y --skill modern-web-guidance",
+      "category": "Web Development / Frontend / Best Practices (HTML/CSS/JS)",
+      "triggers": ["HTML/CSS e JS no navegador", "modais/dialogs/popovers", "tabelas", "dark mode", "container queries", "anchor positioning", "view transitions", "scroll-driven animations", "forms/validation/autofill", "acessibilidade", "CWV (LCP, INP, CLS)", "security/passkeys", "web components", "built-in AI", "WASM"],
+      "optional_deps": ["node >= 18 (npx modern-web-guidance@latest search/retrieve; requer rede na 1ª execução)"]
+    },
+    {
+      "id": "hallmark",
+      "repo": "nutlope/hallmark",
+      "url": "https://github.com/nutlope/hallmark",
+      "license": "MIT",
+      "install_cmd": "npx -y skills@latest add nutlope/hallmark -g -y --skill hallmark",
+      "category": "Web Development / Frontend / Design",
+      "triggers": ["hallmark", "/hallmark redesign", "design de site", "nova página", "anti-slop UI"],
+      "optional_deps": [
+        "node >= 18 (scripts .mjs)",
+        "puppeteer-core ou puppeteer (capture/render QA)",
+        "Chrome/Chromium instalado"
+      ]
+    }
+  ]
+}

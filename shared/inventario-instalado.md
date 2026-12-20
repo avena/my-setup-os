@@ -334,7 +334,39 @@ Skill customizada em pt-BR para implementar PWAs completas.
 - **Caminho instalado (global):** `~/.agents/skills/progressive-web-app/SKILL.md`
 - **Caminho versionado no MySetupOS:** `.agents/skills/progressive-web-app/SKILL.md`
 - **Symlinks:** `~/.codebuddy/skills/progressive-web-app`, `~/.config/opencode/skills/progressive-web-app` (e demais CLIs existentes)
-- **Script de reinstalação:** `bash shared/instalar-skills-pwa.sh`
+- **Script de reinstalação:** `bash shared/instalar-skills.sh` (wrapper legado: `bash shared/instalar-skills-pwa.sh`)
+
+---
+
+## 15. Skills de Design e Pesquisa — DemoLab + Hallmark (Adicionado em 2026-12-20)
+
+Fontes e comandos: `shared/repositorios-de-skills.md` § 7 e § 8. Instaladas via `npx skills add -g`
+(dono canônico `~/.agents/skills/`) e linkadas nos 13 CLIs existentes.
+
+| Skill | Origem (licença) | Gatilho curto | Precisa de |
+|---|---|---|---|
+| `deep-research` | google-gemini/demolab (Apache-2.0) | pesquisa multi-agente com fontes citadas | — |
+| `gemini-frontend-design` | google-gemini/demolab (Apache-2.0) | criar/redesenhar UI web polida | — |
+| `nano-banana-parallax` | google-gemini/demolab (Apache-2.0) | parallax 2.5D 4K scroll-driven | Node ≥ 22, `npm install` em `scripts/` (`@google/genai`, `sharp`, `playwright` + chromium) |
+| `hallmark` | nutlope/hallmark (MIT) | `/hallmark redesign <path>`, `/hallmark audit <path>` | Node 18+; `puppeteer-core` + Chrome **só** para `sloplint --render` |
+
+- **Caminho instalado (global):** `~/.agents/skills/<skill>/SKILL.md`
+- **Symlinks:** `~/.codebuddy/skills/`, `~/.config/opencode/skills/` (e demais CLIs existentes)
+- **Script de reinstalação:** `bash shared/instalar-skills.sh` (catálogo `shared/skills-catalog.json`; wrappers: `bash shared/instalar-skills-demolab-hallmark.sh` / `bash shared/instalar-skills-pwa.sh`)
+- **Estado das deps nesta máquina (2026-12-20):** Node 24.14 ✓; `puppeteer-core`, Chrome/Chromium e
+  os módulos de `nano-banana-parallax/scripts` **não** instalados — instalar sob demanda, no primeiro uso.
+  `sloplint.mjs` (modo estático) roda com Node puro, sem nada extra.
+
+---
+
+## 16. Skill Modern Web Guidance (Adicionado em 2026-12-20)
+
+- **Nome:** `modern-web-guidance` — **Origem:** GoogleChrome/modern-web-guidance (Apache-2.0), commit `9eb7c28` em `skills-lock.json`
+- **Categoria:** Web Development / Frontend / Best Practices (HTML/CSS/JS)
+- **Gatilhos:** tarefas de HTML/CSS e JS client-side (modais/dialogs/popovers, tabelas, dark mode, container queries, anchor positioning, view transitions, scroll-driven animations, forms/validation/autofill, acessibilidade, CWV, security/passkeys, web components, built-in AI, WASM). Não dispara em backend/infra/tooling.
+- **Cópia versionada:** `.agents/skills/modern-web-guidance/` (SKILL.md + 277 guias) · **Global:** `~/.agents/skills/modern-web-guidance/` · **Symlinks:** 13 CLIs (inclui CodeBuddy e OpenCode)
+- **Instalação:** `bash shared/instalar-skills.sh --only modern-web-guidance` (entrada `upstream` em `shared/skills-catalog.json`)
+- **Relação dos locks:** `skills-lock.json` (repo) = lock de projeto/origem; `~/.agents/.skill-lock.json` = lock global do CLI `npx skills`; `shared/skills-catalog.json` = catálogo declarativo do setup.
 
 ---
 

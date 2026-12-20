@@ -60,11 +60,14 @@ npx skills add https://github.com/google/elephant-goldfish-model --skill '*' --g
 bash /home/livre/my-setup-os/shared/instalar-skills-mattpocock.sh
 ```
 
-### Skill Progressive Web App (~/.agents/skills/progressive-web-app)
-Versão customizada em pt-BR, versionada em `.agents/skills/progressive-web-app/SKILL.md`:
+### Skills locais e upstream (catálogo central)
+Fonte declarativa: `shared/skills-catalog.json`. O instalador sincroniza locales (`.agents/skills/*`, ex.: `progressive-web-app`), instala upstream faltantes (`deep-research`, `gemini-frontend-design`, `nano-banana-parallax`, `hallmark`) e recria os symlinks nos CLIs:
 ```bash
-bash /home/livre/my-setup-os/shared/instalar-skills-pwa.sh
+bash /home/livre/my-setup-os/shared/instalar-skills.sh --check   # status [OK]/[FALTA]
+bash /home/livre/my-setup-os/shared/instalar-skills.sh           # instala/sincroniza
+bash /home/livre/my-setup-os/shared/instalar-skills.sh --update  # força update das upstream
 ```
+Wrappers legados: `instalar-skills-pwa.sh` e `instalar-skills-demolab-hallmark.sh` delegam ao script unificado.
 
 ### Instalar todas as skills em um novo projeto:
 ```bash

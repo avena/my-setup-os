@@ -43,7 +43,9 @@ my-setup-os/
 │   ├── README.md                      # Explicação das configurações compartilhadas
 │   ├── instalar-skills-novo-projeto.sh# Configura EGM e Security Audit em novos projetos
 │   ├── instalar-skills-mattpocock.sh  # Sincroniza skills entre os 9 coding CLIs
-│   ├── instalar-skills-pwa.sh         # Instala/sincroniza a skill progressive-web-app nos CLIs
+│   ├── skills-catalog.json            # Catálogo declarativo de skills (local + upstream)
+│   ├── instalar-skills.sh             # Instalador unificado/idempotente (catálogo → ~/.agents/skills + symlinks)
+│   ├── instalar-skills-pwa.sh         # Wrapper legado (--only progressive-web-app)
 │   ├── inventario-instalado.md        # Inventário completo de ferramentas e skills
 │   ├── reconstruir-ambiente.md        # Guia de restauração do setup
 │   ├── setup-mcps.sh                  # Gerenciador de servidores MCP por perfil
@@ -223,7 +225,15 @@ O setup conta com um ecossistema completo de **Skills** compartilhadas entre tod
    - Gatilhos: PWA, service worker, manifest, Workbox, offline, instalar app, push notifications (VAPID)
    - Fontes: `artubss/SKILLS-CLAUDE-CODE` (PT-BR, Security A) e `secondsky/claude-skills` (MCP Market)
    - Cópia versionada: `.agents/skills/progressive-web-app/SKILL.md` · Global: `~/.agents/skills/progressive-web-app/` · Symlinks: `~/.codebuddy/skills/` e `~/.config/opencode/skills/` (e demais CLIs)
-   - Instalação/sincronização: `bash shared/instalar-skills-pwa.sh`
+   - Instalação/sincronização: `bash shared/instalar-skills.sh` (catálogo `shared/skills-catalog.json`; wrapper legado `bash shared/instalar-skills-pwa.sh`)
+
+4. **Design e Pesquisa Profunda (DemoLab + Hallmark)**:
+   - `deep-research`, `gemini-frontend-design`, `nano-banana-parallax` — [google-gemini/demolab](https://github.com/google-gemini/demolab) (Apache-2.0)
+   - `hallmark` — [nutlope/hallmark](https://github.com/nutlope/hallmark) (MIT, Together AI)
+   - Gatilhos: pesquisa multi-agente com fontes citadas, frontend polido sob medida, parallax 2.5D 4K scroll-driven, `/hallmark redesign <path>`, `/hallmark audit <path>`
+   - Global: `~/.agents/skills/` · Symlinks: `~/.codebuddy/skills/` e `~/.config/opencode/skills/` (e demais CLIs)
+   - Instalação/sincronização: `bash shared/instalar-skills-demolab-hallmark.sh`
+   - Fontes, gatilhos e dependências extras: `shared/repositorios-de-skills.md` § 7–8
 
 ---
 
