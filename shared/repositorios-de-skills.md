@@ -78,6 +78,13 @@ visita em campo (voz/texto)
 
 Regra: **Markdown é o artefato de trabalho**; `.docx` é a saída de entrega. Nunca editar o `.docx` como fonte.
 
+## 6. Fontes da skill `progressive-web-app`
+
+Versão customizada em pt-BR versionada em `.agents/skills/progressive-web-app/SKILL.md` (não sobrescrever com as CLIs abaixo):
+
+- `artubss/SKILLS-CLAUDE-CODE` — PT-BR, Security A: `npx -y skills add artubss/SKILLS-CLAUDE-CODE --skill progressive-web-app --agent claude-code`
+- `secondsky/claude-skills` (MCP Market): `npx skillfish add secondsky/claude-skills progressive-web-app`
+
 ---
 
-*Registrado em 2026-11-16*
+*Registrado em 2026-11-16 · atualizado em 2026-12-20*

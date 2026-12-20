@@ -16,6 +16,7 @@ Arquivo de configuração do Git, válido para todos os ambientes. Contém:
 ### Scripts e Templates de Skills para Coding Agents
 - **`instalar-skills-novo-projeto.sh`**: Script para configurar e registrar automaticamente o EGM (Google) e o Security Audit (Cloudflare) em novos repositórios.
 - **`instalar-skills-mattpocock.sh`**: Script de sincronização que propaga as skills para os 9 CLIs de coding agents.
+- **`instalar-skills-pwa.sh`**: Instala/sincroniza a skill `progressive-web-app` em `~/.agents/skills/` e propaga por symlink para os CLIs (CodeBuddy, OpenCode, Claude etc.).
 - **`inventario-instalado.md`**: Inventário consolidado do sistema, pacotes, plugins e skills instaladas.
 - **`reconstruir-ambiente.md`**: Guia passo a passo para restaurar todo o ambiente a partir do zero.
 - **`templates/novo-projeto/`**: Template contendo `skills-lock.json` e `opencode.jsonc` pré-configurados.

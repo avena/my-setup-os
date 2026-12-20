@@ -43,6 +43,7 @@ my-setup-os/
 │   ├── README.md                      # Explicação das configurações compartilhadas
 │   ├── instalar-skills-novo-projeto.sh# Configura EGM e Security Audit em novos projetos
 │   ├── instalar-skills-mattpocock.sh  # Sincroniza skills entre os 9 coding CLIs
+│   ├── instalar-skills-pwa.sh         # Instala/sincroniza a skill progressive-web-app nos CLIs
 │   ├── inventario-instalado.md        # Inventário completo de ferramentas e skills
 │   ├── reconstruir-ambiente.md        # Guia de restauração do setup
 │   ├── setup-mcps.sh                  # Gerenciador de servidores MCP por perfil
@@ -215,6 +216,14 @@ O setup conta com um ecossistema completo de **Skills** compartilhadas entre tod
 
 2. **Security Audit (Cloudflare)**:
    - Auditoria rigorosa de vulnerabilidades e segurança arquitetural com caçadores e verificadores adversariais.
+
+3. **Progressive Web App (`progressive-web-app`)**:
+   - PWA instalável em pt-BR: `manifest.json`, `index.html` (iOS/Safari), `app.js` (instalação), `sw.js` (App Shell + estratégias de cache), `offline.html`, Web Push (VAPID), Workbox e checklist Lighthouse.
+   - Categoria: Mobile / Web Development / Frontend / Offline-First
+   - Gatilhos: PWA, service worker, manifest, Workbox, offline, instalar app, push notifications (VAPID)
+   - Fontes: `artubss/SKILLS-CLAUDE-CODE` (PT-BR, Security A) e `secondsky/claude-skills` (MCP Market)
+   - Cópia versionada: `.agents/skills/progressive-web-app/SKILL.md` · Global: `~/.agents/skills/progressive-web-app/` · Symlinks: `~/.codebuddy/skills/` e `~/.config/opencode/skills/` (e demais CLIs)
+   - Instalação/sincronização: `bash shared/instalar-skills-pwa.sh`
 
 ---
 

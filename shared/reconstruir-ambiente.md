@@ -60,6 +60,12 @@ npx skills add https://github.com/google/elephant-goldfish-model --skill '*' --g
 bash /home/livre/my-setup-os/shared/instalar-skills-mattpocock.sh
 ```
 
+### Skill Progressive Web App (~/.agents/skills/progressive-web-app)
+Versão customizada em pt-BR, versionada em `.agents/skills/progressive-web-app/SKILL.md`:
+```bash
+bash /home/livre/my-setup-os/shared/instalar-skills-pwa.sh
+```
+
 ### Instalar todas as skills em um novo projeto:
 ```bash
 # Na raiz do novo projeto:

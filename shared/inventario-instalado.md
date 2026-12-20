@@ -323,4 +323,19 @@ Fontes registradas em `shared/repositorios-de-skills.md`. Instaladas em `~/.agen
 
 ---
 
+## 14. Skill Progressive Web App (Adicionado em 2026-12-19)
+
+Skill customizada em pt-BR para implementar PWAs completas.
+
+- **Nome:** `progressive-web-app`
+- **Categoria:** Mobile / Web Development / Frontend / Offline-First
+- **Gatilhos:** PWA, service worker, manifest, Workbox, offline, instalar app, push notifications (VAPID)
+- **Fontes/Referências:** `artubss/SKILLS-CLAUDE-CODE` (PT-BR, Security A) e `secondsky/claude-skills` (MCP Market)
+- **Caminho instalado (global):** `~/.agents/skills/progressive-web-app/SKILL.md`
+- **Caminho versionado no MySetupOS:** `.agents/skills/progressive-web-app/SKILL.md`
+- **Symlinks:** `~/.codebuddy/skills/progressive-web-app`, `~/.config/opencode/skills/progressive-web-app` (e demais CLIs existentes)
+- **Script de reinstalação:** `bash shared/instalar-skills-pwa.sh`
+
+---
+
 *Este arquivo pode ser usado para reconstruir o ambiente em novas instalações/WSL/containers*
