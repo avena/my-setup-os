@@ -3,7 +3,7 @@
 Referência do `~/.codebuddy/models.json`: como o CodeBuddy enxerga os modelos, o papel do
 gateway local **9Router** e o provedor **Alibaba Token Plan** (último configurado).
 
-Cópia versionada do arquivo ativo (68 modelos): [`shared/templates/codebuddy/models.json`](../shared/templates/codebuddy/models.json).
+Cópia versionada do arquivo ativo (131 modelos): [`shared/templates/codebuddy/models.json`](../shared/templates/codebuddy/models.json).
 
 ```text
 CodeBuddy ──OpenAI chat/completions──> 9Router 127.0.0.1:20128
@@ -38,19 +38,21 @@ CodeBuddy ──OpenAI chat/completions──> 9Router 127.0.0.1:20128
   (OpenRouter, NVIDIA, Token Plan `sk-sp-…`, OAuth do CodeBuddy/Cline/Kilo) ficam no
   9Router (`~/.9router/db/data.sqlite`, tabela `providerConnections`).
 
-## 2. Estado atual (2026-12-06)
+## 2. Estado atual (2026-12-23)
 
-**68 modelos**: 20 apontam **direto** para `https://integrate.api.nvidia.com/v1/chat/completions`
-(NVIDIA NIM, chave `nvapi-…` do provider `nvidia-nim`) e 48 para o gateway
+**131 modelos**: 20 apontam **direto** para `https://integrate.api.nvidia.com/v1/chat/completions`
+(NVIDIA NIM, chave `nvapi-…` do provider `nvidia-nim`) e 111 para o gateway
 `http://127.0.0.1:20128/v1/chat/completions` (chave `sk-…` do gateway). Cada id precisa estar
 também na lista `availableModels`.
 
 | Destino | Qtd | Detalhe |
 |---|---|---|
 | **NVIDIA NIM direto** | 20 | ids do catálogo NVIDIA: `nvidia/nemotron-*`, `moonshotai/kimi-k3.1-pro`, `google/gemma-*`, `poolside/laguna-*`, `mistralai/mistral-large-4-1t-a52b`, `stepfun-ai/step-5-preview`, `meta/muse-glimmer-30b`, `bigcode/starcoder2-15b`, `minimaxai/minimax-m3.1-flash`, `z-ai/glm-5.3-flash`, `openai/gpt-oss-120b`, `thinkingmachines/inkling-2-small` |
-| `openrouter/` | 14 | gateway → OpenRouter | sufixos `:free` / `:floor` (roteamento de menor custo) |
+| `openrouter/` | 41 | gateway → OpenRouter | sufixos `:free` / `:floor` / `:relace` |
+| `kc/` | 19 | gateway → Kilo Code | inclui `kc/kilo-auto/free` |
+| `alib/` | 18 | gateway → Alibaba Token Plan | `alib/auto`, `deepseek-v4*`, `qwen3.7/3.8/4`, `glm-5.2/5.3/5.4` |
 | `oc/` | 12 | gateway → OpenCode | modelos free do ecossistema OpenCode |
-| `kc/` | 10 | gateway → Kilo Code | inclui `kc/kilo-auto/free` |
+| `tokenrouter/` | 9 | gateway → TokenRouter | `deepseek/*`, `kimi-k3*`, `glm-5.3*`, `gemini-3.5/3.6` |
 | `cbai/` | 8 | gateway → CodeBuddy intl (OAuth) | caminho normal do CodeBuddy; token renovado pelo 9Router |
 | `mmg/` | 3 | gateway → MiniMax (code global) | `MiniMax-M3`, `M3.1-Flash`, `M3.1-Flash-Preview` |
 | `cl/` | 1 | gateway → Cline | `cl/cline-free/solar-mini4` |
@@ -74,8 +76,8 @@ Antes, os 23 `alib/*` apontavam **direto** para a URL da Alibaba (64 modelos no 
 Em 2026-11-16 foram migrados para o gateway: o 9Router já servia os `alib/*` no `GET /v1/models`,
 então bastou trocar `url` e `apiKey` nas 23 entradas → **87/87 no mesmo gateway**.
 
-> Desde 23/11/2026 as entradas `alib/*` foram removidas do arquivo (restaram 62); hoje o
-> Token Plan sobrevive apenas como documentação histórica — nenhum `alib/` fica registrado.
+> Em 23/11/2026 as entradas `alib/*` foram removidas (restaram 62); em 23/12/2026 voltaram
+> (18 entradas) junto com a atualização para 131 modelos.
 
 ## 4. Uso e manutenção
 
@@ -96,7 +98,7 @@ cp shared/templates/codebuddy/models.json ~/.codebuddy/models.json
 
 ### Windows (`%USERPROFILE%\.codebuddy\models.json`)
 
-O arquivo é o **mesmo** do Linux (68 modelos: 20 diretos na NVIDIA NIM + 48 via gateway em
+O arquivo é o **mesmo** do Linux (131 modelos: 20 diretos na NVIDIA NIM + 111 via gateway em
 `http://127.0.0.1:20128`).
 A ponte até o gateway roda no WSL é um **portproxy** do Windows:
 
@@ -124,7 +126,7 @@ Copy-Item shared\templates\codebuddy\models.json "$env:USERPROFILE\.codebuddy\mo
 > (portproxy, teste, firewall) para consulta sem o repo à mão.
 
 **Adicionar um modelo:** nova entrada com `id = <prefixo>/<modelo>`, `url` e `apiKey` do gateway.
-O prefixo precisa existir como conexão no 9Router; para um provedor novo, registre a conexão
+O prefixo precisa existir como conexão no 9Router (inclui `alib` e `tokenrouter`); para um provedor novo, registre a conexão
 openai-compatible lá (definindo `prefix` e `baseUrl`) antes de adicionar entradas aqui.
 
 **Adicionar um modelo NVIDIA NIM direto** (exemplo feito em 06/12/2026 com

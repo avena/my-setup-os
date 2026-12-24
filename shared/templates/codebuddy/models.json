@@ -155,348 +155,12 @@
       "supportsReasoning": false
     },
     {
-      "id": "openrouter/recursive/flint-v1.0:free",
-      "name": "openrouter/recursive/flint-v1.0:free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
-      "name": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "openrouter/dots-studio/dots-3-note-preview:free",
-      "name": "openrouter/dots-studio/dots-3-note-preview:free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "openrouter/nvidia/nemotron-3.5-super-vl:free",
-      "name": "openrouter/nvidia/nemotron-3.5-super-vl:free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "openrouter/nvidia/nemotron-3.5-lightning:free",
-      "name": "openrouter/nvidia/nemotron-3.5-lightning:free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-      "name": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "openrouter/cohere/north-mini-code:free",
-      "name": "openrouter/cohere/north-mini-code:free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "openrouter/minimax/minimax-m3.1-flash:floor",
-      "name": "openrouter/minimax/minimax-m3.1-flash:floor",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "openrouter/deepseek/deepseek-v4.1-flash:floor",
-      "name": "openrouter/deepseek/deepseek-v4.1-flash:floor",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "openrouter/deepseek/deepseek-v4.1-flash:relace",
-      "name": "openrouter/deepseek/deepseek-v4.1-flash:relace",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "openrouter/deepseek/deepseek-v4.1-flash-1017:floor",
-      "name": "openrouter/deepseek/deepseek-v4.1-flash-1017:floor",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "openrouter/openrouter/free",
-      "name": "openrouter/openrouter/free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "openrouter/xiaomi/mimo-v2.6-flash:floor",
-      "name": "openrouter/xiaomi/mimo-v2.6-flash:floor",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "openrouter/z-ai/glm-5.3-flash:floor",
-      "name": "openrouter/z-ai/glm-5.3-flash:floor",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "cbai/minimax-m3",
-      "name": "cbai/minimax-m3",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "cbai/kimi-k2.6",
-      "name": "cbai/kimi-k2.6",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "cbai/kimi-k2.5",
-      "name": "cbai/kimi-k2.5",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "cbai/kimi-k2.7",
-      "name": "cbai/kimi-k2.7",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "cbai/glm-5.2",
-      "name": "cbai/glm-5.2",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "cbai/glm-5v-turbo",
-      "name": "cbai/glm-5v-turbo",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "cbai/deepseek-v4.1-flash",
-      "name": "cbai/deepseek-v4.1-flash",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "cbai/glm-5.1",
-      "name": "cbai/glm-5.1",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "oc/nemotron-3.5-super-vl-free",
-      "name": "oc/nemotron-3.5-super-vl-free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "oc/nemotron-3.5-lightning-free",
-      "name": "oc/nemotron-3.5-lightning-free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "oc/glm-5.3-flash-free",
-      "name": "oc/glm-5.3-flash-free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "oc/mimo-v2.6-flash-free",
-      "name": "oc/mimo-v2.6-flash-free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "oc/deepseek-v4.1-flash-free",
-      "name": "oc/deepseek-v4.1-flash-free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "oc/beam-free",
-      "name": "oc/beam-free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "oc/big-pickle",
-      "name": "oc/big-pickle",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "oc/flint-40b-free",
-      "name": "oc/flint-40b-free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "oc/iceman-free",
-      "name": "oc/iceman-free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "oc/inkling-2-small-free",
-      "name": "oc/inkling-2-small-free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "oc/longcat-2.5-free",
-      "name": "oc/longcat-2.5-free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "oc/minimax-m3.1-flash-free",
-      "name": "oc/minimax-m3.1-flash-free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "kc/nvidia/nemotron-3-ultra-550b-a55b:free",
-      "name": "kc/nvidia/nemotron-3-ultra-550b-a55b:free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "kc/nvidia/nemotron-3.5-super-vl:free",
-      "name": "kc/nvidia/nemotron-3.5-super-vl:free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "kc/openrouter/free",
-      "name": "kc/openrouter/free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "kc/dots-studio/dots-3-note-preview:free",
-      "name": "kc/dots-studio/dots-3-note-preview:free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "kc/nvidia/nemotron-3.5-lightning:free",
-      "name": "kc/nvidia/nemotron-3.5-lightning:free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "kc/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-      "name": "kc/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "kc/kilo-auto/free",
-      "name": "kc/kilo-auto/free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "kc/cohere/north-mini-code:free",
-      "name": "kc/cohere/north-mini-code:free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "kc/reflection/beam-free",
-      "name": "kc/reflection/beam-free",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "kc/stealth/glyph-cluster",
-      "name": "kc/stealth/glyph-cluster",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "cl/cline-free/solar-mini4",
-      "name": "cl/cline-free/solar-mini4",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "mmg/MiniMax-M3.1-Flash",
-      "name": "mmg/MiniMax-M3.1-Flash",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "mmg/MiniMax-M3.1-Flash-Preview",
-      "name": "mmg/MiniMax-M3.1-Flash-Preview",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
-      "id": "mmg/MiniMax-M3",
-      "name": "mmg/MiniMax-M3",
-      "url": "http://127.0.0.1:20128/v1/chat/completions",
-      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
-      "maxInputTokens": 128000
-    },
-    {
       "id": "minimaxai/minimax-m3.1-flash",
       "name": "NVIDIA NIM",
-      "vendor": "user",
       "url": "https://integrate.api.nvidia.com/v1/chat/completions",
       "apiKey": "${NVIDIANIM_API_KEY}",
       "maxInputTokens": 128000,
+      "vendor": "user",
       "supportsToolCall": true,
       "supportsImages": false,
       "supportsReasoning": true
@@ -504,10 +168,10 @@
     {
       "id": "z-ai/glm-5.3-flash",
       "name": "NVIDIA NIM",
-      "vendor": "user",
       "url": "https://integrate.api.nvidia.com/v1/chat/completions",
       "apiKey": "${NVIDIANIM_API_KEY}",
       "maxInputTokens": 128000,
+      "vendor": "user",
       "supportsToolCall": true,
       "supportsImages": false,
       "supportsReasoning": true
@@ -515,10 +179,10 @@
     {
       "id": "poolside/laguna-m-1",
       "name": "NVIDIA NIM",
-      "vendor": "user",
       "url": "https://integrate.api.nvidia.com/v1/chat/completions",
       "apiKey": "${NVIDIANIM_API_KEY}",
       "maxInputTokens": 128000,
+      "vendor": "user",
       "supportsToolCall": true,
       "supportsImages": false,
       "supportsReasoning": false
@@ -526,10 +190,10 @@
     {
       "id": "openai/gpt-oss-120b",
       "name": "NVIDIA NIM",
-      "vendor": "user",
       "url": "https://integrate.api.nvidia.com/v1/chat/completions",
       "apiKey": "${NVIDIANIM_API_KEY}",
       "maxInputTokens": 128000,
+      "vendor": "user",
       "supportsToolCall": true,
       "supportsImages": false,
       "supportsReasoning": true
@@ -537,10 +201,10 @@
     {
       "id": "google/gemma-4-26b-a4b-it",
       "name": "NVIDIA NIM",
-      "vendor": "user",
       "url": "https://integrate.api.nvidia.com/v1/chat/completions",
       "apiKey": "${NVIDIANIM_API_KEY}",
       "maxInputTokens": 128000,
+      "vendor": "user",
       "supportsToolCall": true,
       "supportsImages": false,
       "supportsReasoning": false
@@ -548,13 +212,790 @@
     {
       "id": "thinkingmachines/inkling-2-small",
       "name": "NVIDIA NIM",
-      "vendor": "user",
       "url": "https://integrate.api.nvidia.com/v1/chat/completions",
       "apiKey": "${NVIDIANIM_API_KEY}",
       "maxInputTokens": 128000,
+      "vendor": "user",
       "supportsToolCall": true,
       "supportsImages": false,
       "supportsReasoning": true
+    },
+    {
+      "id": "alib/auto",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/deepseek-v4.1-flash",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/deepseek-v4.1-flash-1017",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/deepseek-v4.1-flash-1214",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/deepseek-v4-flash-0731",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/deepseek-v4-pro-0813",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/qwen3.8-flash",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/qwen3.8-max",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/qwen4-max-preview",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "tokenrouter/deepseek/deepseek-v4.1-flash-1214-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "tokenrouter/deepseek/deepseek-v4.1-flash-1017-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "tokenrouter/deepseek/deepseek-v4-flash",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "tokenrouter/moonshotai/kimi-k3.1-pro",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "tokenrouter/moonshotai/kimi-k3-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "tokenrouter/z-ai/glm-5.3-flash-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "tokenrouter/z-ai/glm-5.3-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "tokenrouter/google/gemini-3.5-flash",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "tokenrouter/google/gemini-3.6-flash",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/baidu/ernie-5.5-flash-preview:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/recursive/flint-v1.0:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/dots-studio/dots-3-note-preview:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-lightning:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/cohere/north-mini-code:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/minimax/minimax-m3.1-flash:floor",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash:floor",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash:relace",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash-1017:floor",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/openrouter/free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/xiaomi/mimo-v2.6-flash:floor",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-flash:floor",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/meta/muse-ember-1.1-20261208:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/meta/muse-spark-1.3-contributor-20260902",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/recursive/flint-v1.1-20261202:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/google/gemma-4-31b-it-20260402:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/google/gemma-4-26b-a4b-it-20260403:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-ultra-550b-a55b-20260604:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-super-vl-20261015:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3.5-lightning-20260807:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/respan/span-01-lite-20260925:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/liquid/lfm-3-1.7b-20261106:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/stealth/tinsel-alpha",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/stealth/space-bunny-alpha",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4-flash-20260731",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash-20260910",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/deepseek/deepseek-v4.1-flash-20261017",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/qwen/qwen3.7-flash-20260727",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/qwen/qwen3.8-flash-20260826",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.2-20260616",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-flash-20260826",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3-flashx-20260918",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/minimax/minimax-m3-20260531",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/minimax/minimax-m3.1-flash-20261019",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/xiaomi/mimo-v2.6-flash-20260921",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/google/gemini-3.8-flash-20260902",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "openrouter/openai/gpt-6-luna-20260922",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "cbai/minimax-m3",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "cbai/kimi-k2.6",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "cbai/kimi-k2.5",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "cbai/kimi-k2.7",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "cbai/glm-5.2",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "cbai/glm-5v-turbo",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "cbai/deepseek-v4.1-flash",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "cbai/glm-5.1",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "oc/nemotron-3.5-super-vl-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "oc/nemotron-3.5-lightning-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "oc/glm-5.3-flash-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "oc/mimo-v2.6-flash-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "oc/deepseek-v4.1-flash-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "oc/beam-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "oc/big-pickle",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "oc/flint-40b-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "oc/iceman-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "oc/inkling-2-small-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "oc/longcat-2.5-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "oc/minimax-m3.1-flash-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/nvidia/nemotron-3.5-super-vl:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/openrouter/free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/dots-studio/dots-3-note-preview:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/nvidia/nemotron-3.5-lightning:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/kilo-auto/free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/cohere/north-mini-code:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/reflection/beam-free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/stealth/glyph-cluster",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/poolside/laguna-s-2.1:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/poolside/laguna-xs-2.1:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/nvidia/nemotron-3-super-120b-a12b:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/meta/muse-ember-1.1:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/recursive/flint-v1.1:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/recursive/flint-v1.0:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/google/gemma-4-31b-it:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/xingchen-agi/xing4.0-29b-a4b:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "kc/liquid/lfm-3-1.7b:free",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "cl/cline-free/solar-mini4",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "mmg/MiniMax-M3.1-Flash",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "mmg/MiniMax-M3.1-Flash-Preview",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "mmg/MiniMax-M3",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/qwen4-max",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/qwen3.7-plus",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/qwen3.7-max",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/qwen3.6-flash",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/qwen4-35b-a3b",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/deepseek-v4-pro",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/glm-5.4",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/glm-5.3",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
+    },
+    {
+      "id": "alib/glm-5.2",
+      "name": "9router",
+      "url": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "maxInputTokens": 128000
     }
   ],
   "availableModels": [
@@ -572,6 +1013,31 @@
     "google/gemma-3-4b-it",
     "meta/muse-glimmer-30b",
     "bigcode/starcoder2-15b",
+    "minimaxai/minimax-m3.1-flash",
+    "z-ai/glm-5.3-flash",
+    "poolside/laguna-m-1",
+    "openai/gpt-oss-120b",
+    "google/gemma-4-26b-a4b-it",
+    "thinkingmachines/inkling-2-small",
+    "alib/auto",
+    "alib/deepseek-v4.1-flash",
+    "alib/deepseek-v4.1-flash-1017",
+    "alib/deepseek-v4.1-flash-1214",
+    "alib/deepseek-v4-flash-0731",
+    "alib/deepseek-v4-pro-0813",
+    "alib/qwen3.8-flash",
+    "alib/qwen3.8-max",
+    "alib/qwen4-max-preview",
+    "tokenrouter/deepseek/deepseek-v4.1-flash-1214-free",
+    "tokenrouter/deepseek/deepseek-v4.1-flash-1017-free",
+    "tokenrouter/deepseek/deepseek-v4-flash",
+    "tokenrouter/moonshotai/kimi-k3.1-pro",
+    "tokenrouter/moonshotai/kimi-k3-free",
+    "tokenrouter/z-ai/glm-5.3-flash-free",
+    "tokenrouter/z-ai/glm-5.3-free",
+    "tokenrouter/google/gemini-3.5-flash",
+    "tokenrouter/google/gemini-3.6-flash",
+    "openrouter/baidu/ernie-5.5-flash-preview:free",
     "openrouter/recursive/flint-v1.0:free",
     "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
     "openrouter/dots-studio/dots-3-note-preview:free",
@@ -586,6 +1052,32 @@
     "openrouter/openrouter/free",
     "openrouter/xiaomi/mimo-v2.6-flash:floor",
     "openrouter/z-ai/glm-5.3-flash:floor",
+    "openrouter/meta/muse-ember-1.1-20261208:free",
+    "openrouter/meta/muse-spark-1.3-contributor-20260902",
+    "openrouter/recursive/flint-v1.1-20261202:free",
+    "openrouter/google/gemma-4-31b-it-20260402:free",
+    "openrouter/google/gemma-4-26b-a4b-it-20260403:free",
+    "openrouter/nvidia/nemotron-3-ultra-550b-a55b-20260604:free",
+    "openrouter/nvidia/nemotron-3.5-super-vl-20261015:free",
+    "openrouter/nvidia/nemotron-3.5-lightning-20260807:free",
+    "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428:free",
+    "openrouter/respan/span-01-lite-20260925:free",
+    "openrouter/liquid/lfm-3-1.7b-20261106:free",
+    "openrouter/stealth/tinsel-alpha",
+    "openrouter/stealth/space-bunny-alpha",
+    "openrouter/deepseek/deepseek-v4-flash-20260731",
+    "openrouter/deepseek/deepseek-v4.1-flash-20260910",
+    "openrouter/deepseek/deepseek-v4.1-flash-20261017",
+    "openrouter/qwen/qwen3.7-flash-20260727",
+    "openrouter/qwen/qwen3.8-flash-20260826",
+    "openrouter/z-ai/glm-5.2-20260616",
+    "openrouter/z-ai/glm-5.3-flash-20260826",
+    "openrouter/z-ai/glm-5.3-flashx-20260918",
+    "openrouter/minimax/minimax-m3-20260531",
+    "openrouter/minimax/minimax-m3.1-flash-20261019",
+    "openrouter/xiaomi/mimo-v2.6-flash-20260921",
+    "openrouter/google/gemini-3.8-flash-20260902",
+    "openrouter/openai/gpt-6-luna-20260922",
     "cbai/minimax-m3",
     "cbai/kimi-k2.6",
     "cbai/kimi-k2.5",
@@ -616,16 +1108,28 @@
     "kc/cohere/north-mini-code:free",
     "kc/reflection/beam-free",
     "kc/stealth/glyph-cluster",
+    "kc/poolside/laguna-s-2.1:free",
+    "kc/poolside/laguna-xs-2.1:free",
+    "kc/nvidia/nemotron-3-super-120b-a12b:free",
+    "kc/meta/muse-ember-1.1:free",
+    "kc/recursive/flint-v1.1:free",
+    "kc/recursive/flint-v1.0:free",
+    "kc/google/gemma-4-31b-it:free",
+    "kc/xingchen-agi/xing4.0-29b-a4b:free",
+    "kc/liquid/lfm-3-1.7b:free",
     "cl/cline-free/solar-mini4",
     "mmg/MiniMax-M3.1-Flash",
     "mmg/MiniMax-M3.1-Flash-Preview",
     "mmg/MiniMax-M3",
-    "minimaxai/minimax-m3.1-flash",
-    "z-ai/glm-5.3-flash",
-    "poolside/laguna-m-1",
-    "openai/gpt-oss-120b",
-    "google/gemma-4-26b-a4b-it",
-    "thinkingmachines/inkling-2-small"
+    "alib/qwen4-max",
+    "alib/qwen3.7-plus",
+    "alib/qwen3.7-max",
+    "alib/qwen3.6-flash",
+    "alib/qwen4-35b-a3b",
+    "alib/deepseek-v4-pro",
+    "alib/glm-5.4",
+    "alib/glm-5.3",
+    "alib/glm-5.2"
   ],
   "providers": {
     "nvidia-nim": {
@@ -677,6 +1181,22 @@
       }
     },
     "openrouter": {
+      "type": "openai-compatible",
+      "baseURL": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "credentials": {
+        "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677"
+      }
+    },
+    "alib": {
+      "type": "openai-compatible",
+      "baseURL": "http://127.0.0.1:20128/v1/chat/completions",
+      "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
+      "credentials": {
+        "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677"
+      }
+    },
+    "tokenrouter": {
       "type": "openai-compatible",
       "baseURL": "http://127.0.0.1:20128/v1/chat/completions",
       "apiKey": "sk-12e1307bdc90c312-hpj8m3-36c8b677",
